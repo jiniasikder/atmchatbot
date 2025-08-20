@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: rgb(240, 235, 235);
+  background: #fdfbfb;
+}
+
+.background {
+  flex: 1;
+  background: url('image/5604049.jpg') no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+}
+
+.atm-container {
+  width: 400px;
+  background: #9D9D9D;
+  border: 10px solid #FF735C;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 30px #ffba9c;
+  margin-right: 150px;
+}
+
+.atm-screen {
+  background:#d6d2d2;
+  padding: 15px;
+  border-radius: 10px;
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  color: #2b2a26;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.atminter{
+text-align: center;
+color: #ff3700;
+border: 1px red;
+
+}
+.atm-input {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  background: #1D333B;
+  border: 1px solid #f64307;
+  color: #ff1900;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px;
+  background: #ff2f00;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.user, .bot {
+  max-width: 80%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  word-wrap: break-word;
+}
+
+.user {
+  background-color: #ffe1db;
+  color: #ff5233;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.bot {
+  background-color: #fff0eb;
+  color: #ff3700;
+  align-self: flex-start;
+  text-align: left;
+}
+
+.login{
+  color: rgb(245, 48, 22);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .background {
+    display: none;
+  }
+
+  .atm-container {
+    width: 90%;
+    margin: 20px auto;
+  }
+}

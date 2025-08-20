@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff735c" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="image/5604049.jpg" />
+  <title>ATM Chatbot</title>
+</head>
+<body>
+  <div class="background"></div>
+
+  <div class="atm-container">
+    <div id="login-screen">
+      <h3 class="login" >Login</h3>
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="pin" placeholder="PIN" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div id="chatbot-screen" style="display: none">
+      <h3 class="atminter">ATM Interface</h3>
+      <div class="atm-screen" id="messages">Welcome to the ATM.</div>
+      <div class="atm-input">
+        <input type="text" id="input" placeholder="Enter command..." />
+        <button onclick="sendMessage()">⏎</button>
+      </div>
+    </div>
+  </div>
+
+<script id="atm-bot" type="text/rivescript">
++ hello
+- Hello! Welcome to the ATM.
+
++hi
+-hello
+
++ how are you
+- I'm good. How can I assist you?
+
++ your feathers
+- My feathers are these commands: check balance, deposit, and withdraw.
+
++ check balance
+- Your current balance is $<get balance>.
+
++ deposit *
+- <call>depositMoney <star></call>
+
++ withdraw *
+- <call>withdrawMoney <star></call>
+
++ bye
+- Goodbye! Thank you for using our ATM.
+</script>
+
+  <script src="https://unpkg.com/rivescript@latest/dist/rivescript.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js');
+    }
+  </script>
+</body>
+</html>

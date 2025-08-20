@@ -1,0 +1,20 @@
+{
+  "name": "ATM Chatbot",
+  "short_name": "ATMBot",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ff735c",
+  "theme_color": "#ff735c",
+  "icons": [
+    {
+      "src": "image/5604049.jpg",
+      "sizes": "192x192",
+      "type": "image/jpg"
+    },
+    {
+      "src": "image/5604049.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg"
+    }
+  ]
+}
